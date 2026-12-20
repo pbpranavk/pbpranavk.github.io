@@ -56,9 +56,9 @@ const ExperienceSection = () => {
             "Building an AI-powered contract review application with Claude, MCP, Python, and Streamlit to analyze contracts and Excel-based requirements and generate structured review outputs.",
             "Developed an MCP-enabled data service exposing pharmaceutical operational data to ground contract analysis in internal business context.",
             "Designing prompts, context strategies, validation rules, and structured outputs for multi-document contract analysis.",
-            "Developing Azure Synapse pipelines and SQL transformations for inventory, dispense status, patient demographics, and enhanced services reporting.",
-            "Modernizing stored-procedure-based processing into SQL workflows using CTEs and dimensional data models across patient, provider, prescription, and operational datasets.",
-            "Automated daily monitoring of production data jobs to identify pipeline failures and operational issues."
+            "Built backend data and retrieval workflows that connect pharmaceutical operational systems with AI applications, transforming inventory, dispense, patient, and service data into structured context consumable by LLM workflows.",
+            "Developed SQL-based application services and transformations across patient, provider, prescription, and operational datasets, enabling AI agents to retrieve and reason over business data through controlled MCP tools.",
+            "Built automated monitoring for 30+ production workflows, improving reliability across AI and application services."
           ]}
         />
         <ExperienceCard
@@ -68,6 +68,7 @@ const ExperienceSection = () => {
           date={"Nov 2024 – Feb 2026"}
           keyResponsibilities={[
             "Built and productionized ML pipelines for reactivation, retargeting, and prospecting across an enterprise advertising platform.",
+            "Built React-based audience workflows integrated with ML services, enabling users to configure targeting criteria and trigger model driven audience generation.",
             "Developed SQL-based feature extraction from BigQuery and maintained Keras training workflows orchestrated with Kubeflow Pipelines and deployed on Vertex AI.",
             "Transformed product-defined audience configurations into training, deployment, and inference pipelines integrating historical data with real-time behavioral events.",
             "Supported ML-powered audience generation from incoming activity streams and historical behavior, with user activity persisted in Bigtable.",
